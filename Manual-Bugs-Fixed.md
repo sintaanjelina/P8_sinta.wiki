@@ -8,4 +8,4 @@ Bugs found through developer tools console are:
 3. Associated label to the input with class not id:
     * `<input class="toggle-all" type="checkbox">`
       `<label for="toggle-all">Mark all as complete</label>`
-       > Fixed become: <input class="toggle-all" id="toggle-all" type="checkbox"> 
+       > Fixed become: `<input class="toggle-all" id="toggle-all" type="checkbox"> `
