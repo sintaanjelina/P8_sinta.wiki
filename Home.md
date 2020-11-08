@@ -1,4 +1,4 @@
-## Todo-list-app Brief
+### Todo-list-app Brief
 ![todolist-app](https://drive.google.com/file/d/1W-t7xlFjzNaRcLB6azz-zwIYQmrNJ6n8/view?usp=sharing)
 
 Todo-list-app is an application for tasks list management. This app allows us to add a new task to todo-list, update the task, delete the task, and change the state of the task to completed or active. This app build with minimalist design and basic todo-list-app functionality.
